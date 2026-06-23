@@ -1,0 +1,77 @@
+# Built application files
+*.apk
+*.ap_
+*.aab
+
+# Files for the ART/Dalvik VM
+*.dex
+
+# Java class files
+*.class
+
+# Generated files
+bin/
+gen/
+out/
+release/
+
+# Gradle files
+.gradle/
+build/
+
+# Local configuration file (sdk path, etc)
+local.properties
+
+# Android Studio / IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+.navigation/
+
+# Kotlin
+.kotlin/
+
+# Signing files — NEVER commit keystore/signing keys
+*.jks
+*.keystore
+
+# Log files
+*.log
+
+# Package Files
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Virtual machine crash logs
+hs_err_pid*
+
+# Mac system files
+.DS_Store
+
+# Windows system files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Office temp files
+~$*
+
+# Claude Code session files
+.claude/
+
+# Decompiled APK output
+cc_decompile/
+
+# Extracted AAR directories (regenerated at build time)
+*_extracted/
+*_inspect/
+
+# APK files in project root
+cc.apk
+
+# Proguard folder (regenerated)
+proguard/
